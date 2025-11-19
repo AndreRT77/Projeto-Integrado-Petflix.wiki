@@ -33,7 +33,7 @@ Tela para cadastro de PET
 | RF05 | Status do Pet | O usuário deve conseguir clicar em links (e-mail e celular) no Footer para iniciar contato. |
 | RF06 | Situação de saúde do Pet |Deve-se informar se o Pet já está vacinado, castrado e vermifugado. |
 
----
+
 Tela para cadastro e gerenciamento de tutores interessados 
 | ID | Requisito Funcional | Descrição |
 | :---: | :---: | :---: |
@@ -41,7 +41,7 @@ Tela para cadastro e gerenciamento de tutores interessados
 | RF02 | Histórico | Visualização de histórico de adoções ou tentativas de adoções de pets. |
 | RF03 | Lista de favoritos/interesse | Possibilidade de adicionar pets em lista de favoritos ou de interesses. |
 
----
+
 Tela para pedidos–
 | ID | Requisito Funcional | Descrição |
 | :---: | :---: | :---: |
@@ -49,7 +49,7 @@ Tela para pedidos–
 | RF02 | Acompanhamento do pedido | Uma função que permite o tutorinteressado a acompanhar o status dopedido de adoção, sendo 3 status: Em Análise, Aprovado, Negado. |
 | RF03 | Notificações | Uma aba de notificações para o tutor interessado, recebendo notificações de mudança de status, o andamento de processo de adoção. |
 
----
+
 Visualizar Animais disponíveis
 | ID | Requisito Funcional | Descrição |
 | :---: | :---: | :---: |
@@ -57,7 +57,7 @@ Visualizar Animais disponíveis
 | RF02 | Filtros | Deve-se poder filtrar os animais por raça, porte, espécie, idade, sexo e status. |
 | RF03 | Lista de favoritos/interesse | Poder visualizar detalhes de cada animal, incluindo histórico, fotos/vídeos e informações do responsável pelo animal. |
 
-
+---
 **Requisitos Não Funcionais (RNF):**
 
 | ID | Requisito Não Funcional | Descrição |
@@ -90,8 +90,7 @@ ONGs de adoção de pets
 ### Premissas e Restrições
 
 **Premissas:**
-*   Será feito em HTML, CSS e JavaScript puro (sem *frameworks* de *frontend* complexos).
-*   O *deploy* final será realizado via **GitHub Pages**.
+*   Será feito em HTML, CSS --
 
 **Restrições:**
 *   **Tecnológica:** Uso restrito a .
@@ -105,12 +104,7 @@ ONGs de adoção de pets
 | WireFrame |19/11/2025 |
 | Mapa conceitual e lógico | 24/11/2025 |
 | Montagem do banco de dados pronta | 25/11/2025 |
-| Html modelado (Estrutura) | 24/10/2025 |
-| CSS pronto (Estilização) | 24/10/2025 |
-| Javascript pronto (Script) | 27/10/2025 |
-| Ajustes finais (Responsividade, JS) | 27/10/2025 |
-| Testes (Funcionais e de Usabilidade) | 27/10/2025 |
-| Postagem (Deploy no GitHub Pages) | 28/10/2025 |
+
 
 ### Riscos
 | Risco Identificado | Probabilidade | Impacto | Mitigação |
@@ -121,7 +115,7 @@ ONGs de adoção de pets
 | Item | Componentes | Descrição |
 | :---: | :---: | :---: |
 | Documentação | Protótipo, Descrição, documentação, e etc | Protótipo: Visão inicial de como o projeto deveria ficar, descrição de tudo do projeto,  e etc|
-|Codigo | Html, CSS, Javascript |  Estrutura, visual e funções, entrega do código completo |
+|Codigo | Html, CSS, Javascript, Banco de dados |  Estrutura, visual e funções, entrega do código completo, banco de dados modelado |
 
 ### Fluxo de caixa do projeto 
 
@@ -129,9 +123,3 @@ ONGs de adoção de pets
 **Orçamento: R$00,00**
 
 **Saídas:**
-
-| Cargo | Preço/hr |  Horas por dia | Dias de trabalho | Total |
-| :---:  | :---:  | :---: | :---: | :---: |
-| Desenvolvedor Fullstack JR | R$18.75 | 6 horas | 4 dias | R$ 450,00 |
-| Designer | R$ 15,58 | 2 horas | 2 dias | R$ 62,32 |
-| Reserva de Contingência | | | | R$70,00 | 
