@@ -5,7 +5,7 @@
 | Versão | Data | Autor | Nota de revisão |
 | :---: | :---: | :---: | :---: |
 | 0.1 | 18/11/2025 | João Pedro | Criação e aprovação inicial da TAP |
-| 0.1 | 19/11/2025 | André Roberto Tavares | Fazendo versão da TAP no Git, e finalizando a TAP |
+| 0.2 | 19/11/2025 | André Roberto Tavares | Fazendo versão da TAP no Git, e finalizando a TAP |
 ### Objetivo
 Documento para formalizar o projeto, alinhando ONGs e Equipe quanto ao escopo e ao requisito crucial de segurança e persistência de dados.
 
