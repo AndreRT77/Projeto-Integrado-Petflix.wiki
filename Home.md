@@ -62,13 +62,14 @@ Visualizar Animais disponíveis
 
 | ID | Requisito Não Funcional | Descrição |
 | :---: | :---: | :---: |
-| RNF01 | Responsividade | O portfólio deve ser totalmente responsivo, adaptando-se a dispositivos móveis (smartphones e tablets) e desktops. |
+| RNF01 | Responsividade | O site deve ser responsivo para multiplataformas. |
 | RNF02 | Performance | O tempo de carregamento da página deve ser rápido (preferencialmente abaixo de 3 segundos). |
-| RNF03 | Compatibilidade | O portfólio deve ser compatível com os principais navegadores modernos (Chrome, Firefox, Edge, Safari). |
+| RNF03 | Compatibilidade | O site deve ser compatível com os principais navegadores modernos (Chrome, Firefox, Edge, Safari). |
 | RNF04 | Usabilidade | A interface deve ser intuitiva e de fácil compreensão para o usuário. |
 | RNF05 | Manutenibilidade | O código deve ser bem estruturado e documentado para facilitar futuras atualizações. |
+| RNF06 | Segurança  |O site deve ter segurança confiável, principalmente com os dados dos usuários, se baseando na LGPD.|
+| RNF07 | Portabilidade |O Site deve ser acessível em multiplataformas, como: Computadores, tablets e celulares.|
 
-### Equipe do projeto
 
 | Nome | Responsabilidade | Nível de autoridade |
 | :---: | :---: | :---: |
