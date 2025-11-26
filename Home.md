@@ -31,9 +31,8 @@ Tela para cadastro de PET
 | RF01 | Cadastrar Informações do Pet |Na tela de cadastro deve ter abas para inserção de informações do animal, como o nome, idade, raça, sexo, necessidades especiais, etc. |
 | RF02 | Inserção de imagens ou vídeos do Pet | Poder inserir fotos e/ou vídeos do pet para adoção. |
 | RF03 | Localização e contato | Deve-se informar a localização do pet (abrigo, casa e etc) e o contato do responsável pelo pet no cadastro. |
-| RF04 | Visualização de Histórico | Deve-se informar o status atual do pet, se está disponível, em processo de adoção ou se já foi adotado. |
-| RF05 | Status do Pet | O usuário deve conseguir clicar em links (e-mail e celular) no Footer para iniciar contato. |
-| RF06 | Situação de saúde do Pet |Deve-se informar se o Pet já está vacinado, castrado e vermifugado. |
+| RF04 | Status do Pet |  Deve-se informar o status atual do pet, se está disponível, em processo de adoção ou se já foi adotado. |
+| RF05 | Situação de saúde do Pet |Deve-se informar se o Pet já está vacinado, castrado e vermifugado. |
 
 
 Tela para cadastro e gerenciamento de tutores interessados 
