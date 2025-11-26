@@ -6,6 +6,8 @@
 | :---: | :---: | :---: | :---: |
 | 0.1 | 18/11/2025 | João Pedro | Criação e aprovação inicial da TAP |
 | 0.2 | 19/11/2025 | André Roberto Tavares | Fazendo versão da TAP no Git, e finalizando a TAP |
+| 0.3 | 26/11/2025 | André Roberto Tavares | Atualizando TAP |
+
 ### Objetivo
 Documento para formalizar o projeto, alinhando ONGs e Equipe quanto ao escopo e ao requisito crucial de segurança e persistência de dados.
 
@@ -13,7 +15,7 @@ Documento para formalizar o projeto, alinhando ONGs e Equipe quanto ao escopo e 
 O objetivo do projeto é não só facilitar o cadastro de animais disponíveis para adoção, como também permitir o cadastro de perfis de tutores interessados na adoção, facilitando assim uma comunicação entre ambas as partes
 
 ### Prazo
-13 dias
+20 dias úteis
 
 ### Descrição do projeto
 O projeto “Adoção Pet” é uma inovação no mundo animal, permitindo que uma pessoa interessada em adotar um pet acesse o nosso site, e escolha o pet desejado, para este site funcionar perfeitamente, é necessário que haja os seguintes requisitos
@@ -82,45 +84,68 @@ André Roberto Tavares
 
 ### Patrocinador:
 ONGs de adoção de pets
+Senai
 
 ### StakeHolders:
-
+André Roberto Tavares
+Arthur Angelus
+João Pedro
+Leonid
+Marcel
+Yuri
+Celso
 
 
 
 ### Premissas e Restrições
 
 **Premissas:**
-*   Será feito em HTML, CSS --
+*   Será feito em HTML, CSS, Javascript e Mysql --
 
 **Restrições:**
-*   **Tecnológica:** Uso restrito a .
-*   **Orçamento:** R$
-*   **Prazo:** O prazo máximo é de 13 dias úteis.
+*   **Tecnológica:** Nenhuma.
+*   **Orçamento:** R$ 4950,
+*   **Prazo:** O prazo máximo é de 20 dias úteis.
 
 ### Marcos
 | Marcos | Previsão |
 | :---: | :---: |
-| Criação da documentação | 19/11/2025 |
-| WireFrame |19/11/2025 |
-| Mapa conceitual e lógico | 24/11/2025 |
-| Montagem do banco de dados pronta | 25/11/2025 |
+| Criação da documentação (TAP, Requisitos) | 19/11/2025 |
+| Wireframe | 25/11/2025 |
+| Mapa Conceitual e Modelo Lógico do BD | 25/11/2025 |
+| Criação do Banco de Dados | 26/11/2025 |
+| Protótipo de alta fidelidade | 26/11/2025 |
+| Desenvolvimento do Front-end (Telas Principais) | 01/12/2025 |
+| Desenvolvimento do Back-end (CRUD, Autenticação) | 05/12/2025 |
+| Integração Front-end + Back-end + BD | 09/12/2025 |
+| Testes Funcionais e Correções | 12/12/2025 |
+| Revisão Final, Documentação e Apresentação | 15/12/2025 |
 
 
 ### Riscos
 | Risco Identificado | Probabilidade | Impacto | Mitigação |
 | :---: | :---: | :---: | :---: |
-| Atrasos na entrega | Alta | Alta | Organização correta ou aumentar o prazo |
+| Atrasos na entrega | Alta | Alta | Organização correta, reuniões e etc |
+| Erros na integração BD | Média | Alta | Testes unitários e revisão de modelo |
+| Problemas de responsividade | Média | Média | Revisão de código, alteração e talvez recorrer a frameworks se for necessário|
+| Falhas de segurança | Baixa | Alta | Revisão de código e testes |
 
 ### Entregáveis
 | Item | Componentes | Descrição |
 | :---: | :---: | :---: |
-| Documentação | Protótipo, Descrição, documentação, e etc | Protótipo: Visão inicial de como o projeto deveria ficar, descrição de tudo do projeto,  e etc|
-|Codigo | Html, CSS, Javascript, Banco de dados |  Estrutura, visual e funções, entrega do código completo, banco de dados modelado |
+| Documentação | TAP, Project, Milestones, Issues, Daily, Documentação Readme.md| Documentos completos, versionados no Git |
+| Código | HTML, CSS, JavaScript, SQL | Sistema funcional, modular e comentado |
+| Banco de Dados | Scripts SQL, modelo conceitual e lógico, banco modelado | MySQL com todas as tabelas, índices e relacionamentos |
+| Protótipo | Figma, protótipo de baixa e alta fidelidade | Interface visual aprovada e responsiva |
 
 ### Fluxo de caixa do projeto 
 
 **Entradas:**
-**Orçamento: R$00,00**
+**Orçamento: R$4950,00**
 
 **Saídas:**
+- **Desenvolvimento Front-end (Arthur Angelus):** R$ 1.500,00  
+- **Desenvolvimento Back-end (João Pedro):** R$ 1.500,00  
+- **Modelagem e Banco de Dados (André Roberto Tavares):** R$ 1.500,00  
+- **Reserva para contingência e imprevistos:** R$ 450,00  
+**Total Saídas: R$ 4.950,00**
