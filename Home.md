@@ -113,7 +113,7 @@ Celso
 | Wireframe | 25/11/2025 |
 | Mapa Conceitual e Modelo Lógico do BD | 25/11/2025 |
 | Criação do Banco de Dados | 26/11/2025 |
-| Protótipo de alta fidelidade | 26/11/2025 |
+| Protótipo de alta fidelidade | 27/11/2025 |
 | Desenvolvimento do Front-end (Telas Principais) | 01/12/2025 |
 | Desenvolvimento do Back-end (CRUD, Autenticação) | 05/12/2025 |
 | Integração Front-end + Back-end + BD | 09/12/2025 |
