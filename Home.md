@@ -7,6 +7,8 @@
 | 0.1 | 18/11/2025 | João Pedro | Criação e aprovação inicial da TAP |
 | 0.2 | 19/11/2025 | André Roberto Tavares | Fazendo versão da TAP no Git, e finalizando a TAP |
 | 0.3 | 26/11/2025 | André Roberto Tavares | Atualizando TAP |
+| 0.4 | 26/11/2025 | André Roberto Tavares | Revisando e alterando a TAP |
+
 
 ### Objetivo
 Documento para formalizar o projeto, alinhando ONGs e Equipe quanto ao escopo e ao requisito crucial de segurança e persistência de dados.
@@ -103,7 +105,7 @@ Celso
 
 **Restrições:**
 *   **Tecnológica:** Nenhuma.
-*   **Orçamento:** R$ 4950,
+*   **Orçamento:** R$ 14850,
 *   **Prazo:** O prazo máximo é de 20 dias úteis.
 
 ### Marcos
@@ -117,8 +119,8 @@ Celso
 | Desenvolvimento do Front-end (Telas Principais) | 01/12/2025 |
 | Desenvolvimento do Back-end (CRUD, Autenticação) | 05/12/2025 |
 | Integração Front-end + Back-end + BD | 09/12/2025 |
-| Testes Funcionais e Correções | 12/12/2025 |
-| Revisão Final, Documentação e Apresentação | 15/12/2025 |
+| Testes Funcionais e Correções | 11/12/2025 |
+| Revisão Final, Documentação e Apresentação | 12/12/2025 |
 
 
 ### Riscos
@@ -140,11 +142,11 @@ Celso
 ### Fluxo de caixa do projeto 
 
 **Entradas:**
-**Orçamento: R$4950,00**
+**Orçamento: R$14850,00**
 
 **Saídas:**
-- **Desenvolvimento Front-end (Arthur Angelus):** R$ 1.500,00  
-- **Desenvolvimento Back-end (João Pedro):** R$ 1.500,00  
-- **Modelagem e Banco de Dados (André Roberto Tavares):** R$ 1.500,00  
-- **Reserva para contingência e imprevistos:** R$ 450,00  
-**Total Saídas: R$ 4.950,00**
+- **Desenvolvimento Front-end (Arthur Angelus):** R$ 3.500,00  
+- **Desenvolvimento Back-end (João Pedro):** R$ 4.500,00  
+- **Modelagem e Banco de Dados (André Roberto Tavares):** R$ 5.500,00  
+- **Reserva para contingência e imprevistos:** R$ 1350,00  
+**Total Saídas: R$14.850,00**
