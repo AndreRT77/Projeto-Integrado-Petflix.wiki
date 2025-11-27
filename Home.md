@@ -7,7 +7,7 @@
 | 0.1 | 18/11/2025 | João Pedro | Criação e aprovação inicial da TAP |
 | 0.2 | 19/11/2025 | André Roberto Tavares | Fazendo versão da TAP no Git, e finalizando a TAP |
 | 0.3 | 26/11/2025 | André Roberto Tavares | Atualizando TAP |
-| 0.4 | 26/11/2025 | André Roberto Tavares | Revisando e alterando a TAP |
+| 0.4 | 27/11/2025 | André Roberto Tavares | Revisando e alterando a TAP |
 
 
 ### Objetivo
