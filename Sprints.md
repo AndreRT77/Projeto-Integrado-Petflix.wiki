@@ -7,6 +7,8 @@ Foi feito o documentação, levantamento de requisitos, TAP, wireframe de baixa 
 Protótipo de alta fidelidade e Back End.
 
 ### Retrospectiva:
-**Pontos positivos:** Foi feito tudo com bastante dialogo e ajuda em outras áreas,
+**Pontos positivos:** Foi feito tudo com bastante dialogo e ajuda em outras áreas.
+
 **Pontos negativos:** grande atraso na prototipação de alta fidelidade
+
 **Pontos a melhorar:** Melhorar a revisão, melhorar as dailies constantes, e etc. 
