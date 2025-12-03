@@ -35,4 +35,4 @@
 
 ## DAILY 03/12/2025
 
-**André**: Daily 03/12/2025, no dia 02/12/2025 eu tentei fazer algumas telas no modelo do tablet, porém perdemos bastante tempo tentando automatizar o processo, e não conseguimos fazer muita coisa por conta da apresentação do TCC, hoje eu revisarei a ajustarei o banco de dados, revisarei a ajustarei a documentação no geral, se sobrar tempo, começarei a ajustar o back end. 
+**André**: Daily 03/12/2025, no dia 02/12/2025 eu tentei fazer algumas telas no modelo do tablet, porém perdemos bastante tempo tentando automatizar o processo, e não conseguimos fazer muita coisa por conta da apresentação do TCC, hoje eu revisarei a ajustarei o banco de dados, revisarei a ajustarei a documentação no geral, se sobrar tempo, começarei a ajustar o back end. (Os que estão passando por revisão já estão terminados, apenas verificando)
