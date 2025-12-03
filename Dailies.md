@@ -4,7 +4,7 @@
 
 **João Pedro**: Dia 25/11/2025 - No dia de ontem (24/11), foi concluído o modelo conceitual do banco de dados e será feito o envio para o DBA realizar a revisão. Hoje após a revisão e conclusão do modelo lógico do BD, se houver tempo, será iniciado o Back
 
-**Arthur**: Dia 25/11/2025, no dia 18/19 foi iniciado o prototipo de baixa fidelidade wireframe tendo sido concluido os frames da tela inicial, login e cadastro de tutor e a tela das informações completas de um pet, no dia de hoje foi finalizado todos os frames restantes incluindo o processo de adoção notificação e tela do usuario, telas para exibir as ONG's parceiras e as unidades que o instituto possui.
+**Arthur**: Dia 25/11/2025, no dia 18/19 foi iniciado o prototipo de baixa fidelidade wireframe tendo sido concluido os frames da tela inicial, login e cadastro de tutor e a tela das informações completas de um pet, no dia de ontem ajudei o joão pedro no modelo conceitual do banco de dados e no dia de hoje foi finalizado todos os frames restantes incluindo o processo de adoção notificação e tela do usuario, telas para exibir as ONG's parceiras e as unidades que o instituto possui e o restante do modelo conceitual e logico do banco de dados.
 
 ## DAILY 26/11/2025
 
@@ -36,3 +36,6 @@
 ## DAILY 03/12/2025
 
 **André**: Daily 03/12/2025, no dia 02/12/2025 eu tentei fazer algumas telas no modelo do tablet, porém perdemos bastante tempo tentando automatizar o processo, e não conseguimos fazer muita coisa por conta da apresentação do TCC, hoje eu revisarei a ajustarei o banco de dados, revisarei a ajustarei a documentação no geral, se sobrar tempo, começarei a ajustar o back end. (Os que estão passando por revisão já estão terminados, apenas verificando)
+
+**Arthur**: dia 03/12/2025, ontem no dia 02 e no dia 01 foram continuado a modelagem do prototipo de alta fidelidade(passamos maior parte do tempo tentando descobrir como usar scale e breakpoints mas não conseguimos usar muito) e foi finalizado o modelo mobile e foi iniciado o modelo de tablet do prototipo, hoje foi continuado o modelo de tablet fazendo maioria das telas apenas restando para fazer o restante do processo de adoção
+
