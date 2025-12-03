@@ -1,0 +1,38 @@
+## DAILY 25/11/2025
+
+**André**: Daily 25/11/2025, no último dia (18/11/2025) eu levantei os requisitos em um documento word separado, e depois passei para a TAP no github, já finalizado
+
+**João Pedro**: Dia 25/11/2025 - No dia de ontem (24/11), foi concluído o modelo conceitual do banco de dados e será feito o envio para o DBA realizar a revisão. Hoje após a revisão e conclusão do modelo lógico do BD, se houver tempo, será iniciado o Back
+
+**Arthur**: Dia 25/11/2025, no dia 18/19 foi iniciado o prototipo de baixa fidelidade wireframe tendo sido concluido os frames da tela inicial, login e cadastro de tutor e a tela das informações completas de um pet, no dia de hoje foi finalizado todos os frames restantes incluindo o processo de adoção notificação e tela do usuario, telas para exibir as ONG's parceiras e as unidades que o instituto possui.
+
+## DAILY 26/11/2025
+
+**André**: Daily 26/11/2025, no último dia (25/11/2025) eu revisei o modelo conceitual, adicionei e retirei coisas, fiz grande parte do modelo lógico, ajudei em outras partes do projeto, e alterei um pouco a documentação, além de ajudar a elaborar as cores e o novo nome do projeto, hoje vou alterar mais a documentação, terminar de vez o lógico, e fazer o script se tudo ocorrer bem, por enquanto, estou sem nenhum problema.
+
+**Arthur:** dia 26/11/2025, hoje comecei a fazer o prototipo de alta fidelidade do projeto começando pelo layout mobile, criei a tela inicial, a tela e a tela de ong e tambem criei a imagem de slogan da tela principal pelo canva, amanha tentarei terminar as telas das unidades, tela de login/registro de usuario tutor ou ong, e as telas individuais para visualização da info do pet e tela de registro/anuncio de um novo pet
+
+## DAILY 27/11/2025
+
+**André**: Daily 27/11/2025, no último dia (26/11/2025) eu terminei o modelo lógico definitivamente, montei o script do BD, complementei a TAP com orçamento e etc, hoje eu ajudarei no protótipo de alta fidelidade e revisar as coisas que fiz anteriormente, por enquanto, pequenos atrasos.
+
+**João Pedro**: Após a finalização do modelo conceitual e inicio do modelo lógico do BD no dia 25/11/2025
+27/11/2025 - Será feito alguns protótipos de alta fidelidade
+
+**Arthur**:  dia 27/11/2025, hoje fiz as telas para as unidades/abrigos, tela de pets disponiveis para adoção, tela de informação do pet e a tela de pets favoritos, amanha começarei e terminarei as telas do processo de adoção e começarei a fazer as telas do formato de tablet e possivelmente de desktop tambem
+
+## DAILY 28/11/2025
+
+**André**: Daily 28/11/2025, no dia 27/11/2025 eu ajudei no protótipo de alta fidelidade, criando as telas de login, hoje eu tentarei fazer um tela de cadastro e uma tela para mostrar quais animais a pessoa colocou para adoção, provavelmente conseguirei fazer pouco pois o professor irá passar atividade.
+
+## DAILY 01/12/2025
+
+**André**: Daily 01/12/2025, estava de atestado.
+
+## DAILY 02/12/2025
+
+**André**: Daily 02/12/2025, no dia 28/11/2025 eu consegui terminar as coisas que falei que iria fazer, as telas do mobile estão supostamente finalizadas, hoje iremos focar em fazer a responsividade das telas, passando a do mobile para o tablet, porém, provavelmente será feita pouca coisa por conta da apresentação de TCC que vai tomar grande parte do nosso tempo.
+
+## DAILY 03/12/2025
+
+**André**: Daily 03/12/2025, no dia 02/12/2025 eu tentei fazer algumas telas no modelo do tablet, porém perdemos bastante tempo tentando automatizar o processo, e não conseguimos fazer muita coisa por conta da apresentação do TCC, hoje eu revisarei a ajustarei o banco de dados, revisarei a ajustarei a documentação no geral, se sobrar tempo, começarei a ajustar o back end. 
