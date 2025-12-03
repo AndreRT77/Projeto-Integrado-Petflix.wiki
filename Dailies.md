@@ -1,6 +1,6 @@
 ## DAILY 25/11/2025
 
-**André**: Daily 25/11/2025, no último dia (18/11/2025) eu levantei os requisitos em um documento word separado, e depois passei para a TAP no github, já finalizado
+**André**: Daily 25/11/2025, no último dia (18-19/11/2025) eu levantei os requisitos em um documento word separado, e depois passei para a TAP no github, já finalizado, hoje eu revisarei o modelo conceitual que os outros membros finalizaram por causa da minha falta no dia 24/11, farei o modelo lógico e irie ajudar no wireframe, além de verificar a documentação do projeto.
 
 **João Pedro**: Dia 25/11/2025 - No dia de ontem (24/11), foi concluído o modelo conceitual do banco de dados e será feito o envio para o DBA realizar a revisão. Hoje após a revisão e conclusão do modelo lógico do BD, se houver tempo, será iniciado o Back
 
