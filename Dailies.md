@@ -27,7 +27,7 @@
 
 ## DAILY 30/11/2025
 
-** João Pedro**: No dia 30/11 será feito a criação dos arquivos básicos para o back.
+**João Pedro**: No dia 30/11 será feito a criação dos arquivos básicos para o back.
 
 ## DAILY 01/12/2025
 
