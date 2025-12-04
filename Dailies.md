@@ -37,6 +37,8 @@
 
 **André**: Daily 02/12/2025, no dia 28/11/2025 eu consegui terminar as coisas que falei que iria fazer, as telas do mobile estão supostamente finalizadas, hoje iremos focar em fazer a responsividade das telas, passando a do mobile para o tablet, porém, provavelmente será feita pouca coisa por conta da apresentação de TCC que vai tomar grande parte do nosso tempo.
 
+**João Pedro**: Daily 02/12/2025 será feito a responsividade dos protótipos
+
 ## DAILY 03/12/2025
 
 **André**: Daily 03/12/2025, no dia 02/12/2025 eu tentei fazer algumas telas no modelo do tablet, porém perdemos bastante tempo tentando automatizar o processo, e não conseguimos fazer muita coisa por conta da apresentação do TCC, hoje eu revisarei a ajustarei o banco de dados, revisarei a ajustarei a documentação no geral, se sobrar tempo, começarei a ajustar o back end. (Os que estão passando por revisão já estão terminados, apenas verificando)
