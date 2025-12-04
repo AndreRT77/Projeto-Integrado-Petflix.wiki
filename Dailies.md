@@ -25,6 +25,10 @@
 
 **André**: Daily 28/11/2025, no dia 27/11/2025 eu ajudei no protótipo de alta fidelidade, criando as telas de login, hoje eu tentarei fazer um tela de cadastro e uma tela para mostrar quais animais a pessoa colocou para adoção, provavelmente conseguirei fazer pouco pois o professor irá passar atividade.
 
+## DAILY 30/11/2025
+
+** João Pedro**: No dia 30/11 será feito a criação dos arquivos básicos para o back.
+
 ## DAILY 01/12/2025
 
 **André**: Daily 01/12/2025, estava de atestado.
