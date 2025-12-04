@@ -39,3 +39,6 @@
 
 **Arthur**: dia 03/12/2025, ontem no dia 02 e no dia 01 foram continuado a modelagem do prototipo de alta fidelidade(passamos maior parte do tempo tentando descobrir como usar scale e breakpoints mas não conseguimos usar muito) e foi finalizado o modelo mobile e foi iniciado o modelo de tablet do prototipo, hoje foi continuado o modelo de tablet fazendo maioria das telas apenas restando para fazer o restante do processo de adoção
 
+## DAILY 04/12/2025
+
+**André**: Daily 04/12/2025, no dia 03/12/2025, eu revisei todo o Banco de dados e ajustei, consertando diversas coisas, e fiz os inserts, revisei e  ajustei a documentação, porém notei várias falhas, e fiz 80% do CRUD do pets, fazendo a controller e o model dele, além de fazer o arquivo de mensagens e o app.js. Hoje consertarei definitivamente a documentação, alterando principalmente a TAP, e talvez farei triggers no script o BD também.
