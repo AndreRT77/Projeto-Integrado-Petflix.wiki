@@ -1,4 +1,4 @@
-**Requisitos Funcionais (RF):**
+## **Requisitos Funcionais (RF):**
 
 ---
 Tela para cadastro de PET 
@@ -35,7 +35,7 @@ Visualizar Animais disponíveis
 | RF03 | Lista de favoritos/interesse | Poder visualizar detalhes de cada animal, incluindo histórico, fotos/vídeos e informações do responsável pelo animal. |
 
 ---
-**Requisitos Não Funcionais (RNF):**
+## **Requisitos Não Funcionais (RNF):**
 
 | ID | Requisito Não Funcional | Descrição |
 | :---: | :---: | :---: |
