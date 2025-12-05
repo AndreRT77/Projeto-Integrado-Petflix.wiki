@@ -26,8 +26,14 @@ resultados positivos, validando a proposta do sistema.
 O projeto “Adoção Pet” é uma inovação no mundo animal, permitindo que uma pessoa interessada em adotar um pet acesse o nosso site, e escolha o pet desejado, para este site funcionar perfeitamente.
 
 ## Principais requisitos
-• Cadastro e autenticação de Protetores, Tutores interessados, ONGs e ;
-• Interface intuitiva, responsiva e acessível;
+* Cadastro e autenticação de Protetores, Tutores interessados, ONGs e ;
+* Interface intuitiva, responsiva e acessível;
+* Consulta de Animais;
+* Envio de pedido para adoção;
+* Acompanhamento do processo de adoção;
+* Lista de interesse;
+
+
 
 | Nome | Responsabilidade | Nível de autoridade |
 | :---: | :---: | :---: |
