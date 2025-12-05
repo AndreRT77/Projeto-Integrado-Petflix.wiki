@@ -32,7 +32,7 @@ Visualizar Animais disponíveis
 | :---: | :---: | :---: |
 | RF01 | Consulta de animais disponíveis | Poder consulta a lista de animais cadastrados por região ou por todo o país. |
 | RF02 | Filtros | Deve-se poder filtrar os animais por raça, porte, espécie, idade, sexo e status. |
-| RF03 | Lista de favoritos/interesse | Poder visualizar detalhes de cada animal, incluindo histórico, fotos/vídeos e informações do responsável pelo animal. |
+| RF03 | Visualizar lista de favoritos/interesse | Poder visualizar detalhes de cada animal, incluindo histórico, fotos/vídeos e informações do responsável pelo animal. |
 
 ---
 ## **Requisitos Não Funcionais (RNF):**
