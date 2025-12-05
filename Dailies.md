@@ -50,3 +50,7 @@
 **André**: Daily 04/12/2025, no dia 03/12/2025, eu revisei todo o Banco de dados e ajustei, consertando diversas coisas, e fiz os inserts, revisei e  ajustei a documentação, porém notei várias falhas, e fiz 80% do CRUD do pets, fazendo a controller e o model dele, além de fazer o arquivo de mensagens e o app.js. Hoje consertarei definitivamente a documentação, alterando principalmente a TAP, e talvez farei triggers no script o BD também.
 
 **Arthur**: Daily 04/12/2025, hoje foi terminado as telas de processo de adoção do pet do layout de tablet, agora so restará fazer as telas do desktop e o prototipo de alta fidelidade estará finalizado
+
+## DAILY 05/12/2025
+
+**André**: Daily 05/12/2025, no dia 04/12/2025, ontem eu ajustei a documentação, alterando a TAP, porém, fiz pouca coisa devido a uma apresentação de TCC, o que encurtou o nosso tempo, hoje eu ajustarei algumas coisas na documentação no geral, alterando os milestones, criando novas issues e etc, e também ajudarei no back end.
