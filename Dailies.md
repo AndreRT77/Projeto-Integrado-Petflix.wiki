@@ -61,3 +61,5 @@
 ## DAILY 09/12/2025
 
 **André**: Daily 09/12/2025, no dia 05/12/2025 eu dei um ajuste final na documentação, alterando datas, editando, adicionando e terminando os milestones, adicionando todos os milestones, consertando e finalizando a TAP. Também ajudei no Back End via Live-share, onde eu fiz as rotas para o "pet", ajustei o controller e o DAO dos Pet que eu havia criado e etc, por enquanto, o único problema é o tempo curto, hoje farei as triggers, procedures e se sobrar tempo ajudarei no front end.
+
+**João Pedro**: Daily 09/12/2025, hoje será dada a continuação na programação do back, revisões dos protótipos e banco 
