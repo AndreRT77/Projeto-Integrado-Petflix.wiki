@@ -56,7 +56,7 @@
 **André**: Daily 05/12/2025, no dia 04/12/2025, ontem eu ajustei a documentação, alterando a TAP, porém, fiz pouca coisa devido a uma apresentação de TCC, o que encurtou o nosso tempo, hoje eu ajustarei algumas coisas na documentação no geral, alterando os milestones, criando novas issues e etc, e também ajudarei no back end.
 
 ## DAILY 06/12/2025
-**João Pedro** Será feito o ajuste de rotas e novas controllers.
+**João Pedro**: Será feito o ajuste de rotas e novas controllers.
 
 ## DAILY 09/12/2025
 
