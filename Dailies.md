@@ -55,6 +55,9 @@
 
 **André**: Daily 05/12/2025, no dia 04/12/2025, ontem eu ajustei a documentação, alterando a TAP, porém, fiz pouca coisa devido a uma apresentação de TCC, o que encurtou o nosso tempo, hoje eu ajustarei algumas coisas na documentação no geral, alterando os milestones, criando novas issues e etc, e também ajudarei no back end.
 
+## DAILY 06/12/2025
+**João Pedro** Será feito o ajuste de rotas e novas controllers.
+
 ## DAILY 09/12/2025
 
 **André**: Daily 09/12/2025, no dia 05/12/2025 eu dei um ajuste final na documentação, alterando datas, editando, adicionando e terminando os milestones, adicionando todos os milestones, consertando e finalizando a TAP. Também ajudei no Back End via Live-share, onde eu fiz as rotas para o "pet", ajustei o controller e o DAO dos Pet que eu havia criado e etc, por enquanto, o único problema é o tempo curto, hoje farei as triggers, procedures e se sobrar tempo ajudarei no front end.
