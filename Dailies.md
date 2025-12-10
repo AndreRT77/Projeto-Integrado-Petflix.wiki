@@ -63,3 +63,7 @@
 **André**: Daily 09/12/2025, no dia 05/12/2025 eu dei um ajuste final na documentação, alterando datas, editando, adicionando e terminando os milestones, adicionando todos os milestones, consertando e finalizando a TAP. Também ajudei no Back End via Live-share, onde eu fiz as rotas para o "pet", ajustei o controller e o DAO dos Pet que eu havia criado e etc, por enquanto, o único problema é o tempo curto, hoje farei as triggers, procedures e se sobrar tempo ajudarei no front end.
 
 **João Pedro**: Daily 09/12/2025, hoje será dada a continuação na programação do back, revisões dos protótipos e banco 
+
+## DAILY 10/12/2025
+
+**André**: Daily 10/12/2025, no dia 09/12/2025 eu fiz algumas triggers e procedures, porém, ao repensar certas coisas do próprio banco, notamos que teremos que fazer algumas mudanças, como por exemplo, criar a tbl_usuário e a partir dela, ao fazer alguma ação como colocar um pet para adoção ela ser "promovida" a tbl_responsavel_pet ou ao colocar um pet na lista de interesses, ser "promovida" a tbl_tutor_interessado, e etc. Além de revisarmos o Protótipo de alta fidelidade, e notamos que além de faltar telas que estão no requisitos, notamos que tem telas desnecessárias e que só atrasariam o desenvolvimento do software. Hoje farei as telas que faltam no figma, atualizarei os modelos do bd e o próprio script, continuarei fazendo triggers e procedures, e se sobrar tempo, ajudarei no back ou no front end.
