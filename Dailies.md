@@ -71,3 +71,5 @@
 ## DAILY 11/12/2025
 
 **André**: Daily 11/12/2025, no dia 10/12/2025 eu testei as triggers que fiz, consertei bastante coisa e está funcionando, porém ainda tenho que fazer mais ajustes depois no banco de dados como um todo, também fiz algumas alterações necessárias no figma, não consegui alterar nada no back e no front ontem, porém, hoje eu ajudarei em todas as partes para tentar terminar o projeto ainda hoje, o que é bem improvável, considerando o que falta e o prazo curto.
+
+**João Pedro**: Daily 11/12/2025 - Será dada a continuidade no código de backend
