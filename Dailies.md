@@ -81,3 +81,7 @@
 **João Pedro**: Daily 11/12/2025 - Será dada a continuidade no código de backend
 
 **Arthur Angelus**: Daily 11/12/2025, hoje foi finalizado a tela de favoritos e foi iniciado as telas de pets anunciados e a tela de pets disponiveis, a tela de pets anunciados tambem foi finalizada
+
+## DAILY 12/12/2025
+
+**André**: Daily 12/12/2025, no dia 11/12/2025, eu ajudei no back end, fazendo alguns CRUDS,todas as rotas, e atualizando o app.js para pegar as rotas, fizemos grande parte do back end, também fiz as alterações no figma e ligeiras atualizações no banco, hoje darei continuidade em tudo, o adiamento da entrega foi um grande alívio, com certeza ajudará muito para entregar tudo funcionando.
