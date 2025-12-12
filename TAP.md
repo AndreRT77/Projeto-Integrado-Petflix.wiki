@@ -9,6 +9,7 @@
 | 0.3 | 26/11/2025 | André Roberto Tavares | Atualizando TAP |
 | 0.4 | 27/11/2025 | André Roberto Tavares | Revisando e alterando a TAP |
 | 0.5 | 04/12/2025 | André Roberto Tavares | Consertando a TAP |
+| 0.6 | 12/12/2025 | André Roberto Tavares | Atualizando o prazo final |
 
 
 ### Objetivo
@@ -20,7 +21,7 @@ na adoção de animais, centralizando oportunidades de adoção em uma única pl
 resultados positivos, validando a proposta do sistema.
 
 ### Prazo
-20 dias úteis
+21 dias úteis
 
 ### Descrição do projeto
 O projeto “Adoção Pet” é uma inovação no mundo animal, permitindo que uma pessoa interessada em adotar um pet acesse o nosso site, e escolha o pet desejado, para este site funcionar perfeitamente.
@@ -81,7 +82,7 @@ Celso
 | Desenvolvimento do Back-end (CRUD, Autenticação) | 05/12/2025 |
 | Integração Front-end + Back-end + BD | 09/12/2025 |
 | Testes Funcionais e Correções | 11/12/2025 |
-| Revisão Final, Documentação e Apresentação | 12/12/2025 |
+| Revisão Final, Documentação e Apresentação | 15/12/2025 |
 
 
 ### Riscos
