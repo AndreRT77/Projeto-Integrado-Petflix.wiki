@@ -87,3 +87,7 @@
 **André**: Daily 12/12/2025, no dia 11/12/2025, eu ajudei no back end, fazendo alguns CRUDS,todas as rotas, e atualizando o app.js para pegar as rotas, fizemos grande parte do back end, também fiz as alterações no figma e ligeiras atualizações no banco, hoje darei continuidade em tudo, o adiamento da entrega foi um grande alívio, com certeza ajudará muito para entregar tudo funcionando.
 
 **João Pedro**: Daily 12/12/2025 - Na madrugada do dia 11 para o 12 foi feito algumas mudanças nos códigos visando otimizar mais a produção e priorizar a entrega, porém a data de entrega do projeto foi adiada para o dia 15, então durante a manhã do dia 12 será feito mais correções e melhorias no código.
+
+## DAILY 15/12/2025
+
+**André**: Daily 15/12/2025, no dia 12/12/2025, eu verifiquei os CRUDS e fui arrumando erros, eu iria fazer no sábado e domingo, porém, só consegui fazer algo de fato no domingo a noite por conta de compromissos, eu tinha conseguido arrumar a responsabilidade das únicas 2 telas que tinhamos, e comecei a fazer o cadastro para os pets, até a energia cair, que além de me impossibilitar de continuar, também me fez perder qualquer progresso que eu tinha feito.
