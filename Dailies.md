@@ -92,4 +92,4 @@
 
 **André**: Daily 15/12/2025, no dia 12/12/2025, eu verifiquei os CRUDS e fui arrumando erros, eu iria fazer mais coisas no sábado e domingo, porém, só consegui fazer algo de fato no domingo a noite por conta de compromissos, eu tinha conseguido arrumar a responsabilidade das únicas 2 telas que tinhamos, e comecei a fazer o cadastro para os pets, até a energia cair, que além de me impossibilitar de continuar, também me fez perder qualquer progresso que eu tinha feito.
 
-**João Pedro**: Daily 15/12/2025 - Na virada do dia 14 para o 15, durante a madrugada, Foi feito alguns ajustes no back, testes de rotas e pequenas alterações no front, o planejado para hoje é continuar com testes de rotas/ajustes do back e ajudar o desenvolvedor front, tendo em vista que somente 3 telas foram feitas.
+**João Pedro**: Daily 15/12/2025 - Na virada do dia 14 para o 15, durante a madrugada, foi feito alguns ajustes no back, testes de rotas e pequenas alterações no front. O planejado para hoje é continuar com testes de rotas/ajustes do back e ajudar o desenvolvedor front, tendo em vista que somente 3 telas foram feitas.
