@@ -90,4 +90,4 @@
 
 ## DAILY 15/12/2025
 
-**André**: Daily 15/12/2025, no dia 12/12/2025, eu verifiquei os CRUDS e fui arrumando erros, eu iria fazer no sábado e domingo, porém, só consegui fazer algo de fato no domingo a noite por conta de compromissos, eu tinha conseguido arrumar a responsabilidade das únicas 2 telas que tinhamos, e comecei a fazer o cadastro para os pets, até a energia cair, que além de me impossibilitar de continuar, também me fez perder qualquer progresso que eu tinha feito.
+**André**: Daily 15/12/2025, no dia 12/12/2025, eu verifiquei os CRUDS e fui arrumando erros, eu iria fazer mais coisas no sábado e domingo, porém, só consegui fazer algo de fato no domingo a noite por conta de compromissos, eu tinha conseguido arrumar a responsabilidade das únicas 2 telas que tinhamos, e comecei a fazer o cadastro para os pets, até a energia cair, que além de me impossibilitar de continuar, também me fez perder qualquer progresso que eu tinha feito.
