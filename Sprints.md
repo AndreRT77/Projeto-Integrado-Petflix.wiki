@@ -12,3 +12,17 @@ Protótipo de alta fidelidade e Back End.
 **Pontos negativos:** grande atraso na prototipação de alta fidelidade
 
 **Pontos a melhorar:** Melhorar a revisão, melhorar as dailies constantes, e etc. 
+
+## Sprint 02/11 - 16/12/2025
+
+### Tarefas feitas durante esse período:
+Foi feito o protótipo de alta fidelidade, quase toda documentação, o back end completo, as triggers, uma parte do front end, e etc.
+### Tarefas em progresso: 
+Front end
+
+### Retrospectiva:
+**Pontos positivos:** ajuda parcial entre as áreas.
+
+**Pontos negativos:** Protótipo de alta fidelidade ainda foi entregue de forma atrasada, e faltando bastante partes do requisitos, necessitando mais alterações pós revisão, front end com extremo atraso e entregas incompletas.
+
+**Pontos a melhorar:** Melhorar as dailies constantes, entregas, competência, pontualidade e compromisso.
