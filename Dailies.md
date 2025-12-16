@@ -90,6 +90,10 @@
 
 ## DAILY 15/12/2025
 
-**André**: Daily 15/12/2025, no dia 12/12/2025, eu verifiquei os CRUDS e fui arrumando erros, eu iria fazer mais coisas no sábado e domingo, porém, só consegui fazer algo de fato no domingo a noite por conta de compromissos, eu tinha conseguido arrumar a responsabilidade das únicas 2 telas que tinhamos, e comecei a fazer o cadastro para os pets, até a energia cair, que além de me impossibilitar de continuar, também me fez perder qualquer progresso que eu tinha feito.
+**André**: Daily 15/12/2025, no dia 12/12/2025, eu verifiquei os CRUDS e fui arrumando erros, eu iria fazer mais coisas no sábado e domingo, porém, só consegui fazer algo de fato no domingo a noite por conta de compromissos, eu tinha conseguido arrumar a responsabilidade das únicas 2 telas que tinhamos, e comecei a fazer o cadastro para os pets, até a energia cair, que além de me impossibilitar de continuar, também me fez perder qualquer progresso que eu tinha feito, hoje eu farei mais testes nas triggers criadas, e farei novas, e possivelmente, farei parte do front end.
 
 **João Pedro**: Daily 15/12/2025 - Na virada do dia 14 para o 15, durante a madrugada, foi feito alguns ajustes no back, testes de rotas e pequenas alterações no front. O planejado para hoje é continuar com testes de rotas/ajustes do back e ajudar o desenvolvedor front, tendo em vista que somente 3 telas foram feitas.
+
+## DAILY 16/12/2025
+
+**André**: Daily 16/12/2025 - No dia 15/12/2025, eu corrigi as triggers existentes e tentei desenvolver algumas procedures, mas não obtive muito sucesso. Também trabalhei no front-end, finalizando as telas de pedidos, tela de login, detalhes do pet, e fiz melhorias no cadastro de pets, que estava bem desorganizado. Dei uma ajustada nas telas de favoritos, ONGs e perfil. Após perceber alguns problemas, tive que alterar o Figma novamente. O principal problema continua sendo o atraso, o responsável pelo front-end entrega as tarefas incompletas e com muita lentidão, o que tem dificultado o trabalho para as duas outras pessoas da equipe, atrasando a entrega do trabalho como um todo.
